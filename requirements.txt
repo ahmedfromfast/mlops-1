@@ -1,0 +1,10 @@
+scikit-learn
+numpy
+pandas
+dvc
+joblib 
+pyyaml
+flask
+kagglehub
+matplotlib
+seaborn
